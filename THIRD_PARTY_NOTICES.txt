@@ -1,0 +1,13 @@
+文房具ブラスター 体験版 — 作者以外の部品
+
+- M PLUS Rounded 1c (フォント)
+  SIL Open Font License 1.1  https://openfontlicense.org/open-font-license-official-text/
+  https://fonts.google.com/specimen/M+PLUS+Rounded+1c
+- 851チカラヅヨク (フォント)
+  8:51:22 pm 様の自由配布フォント
+- Phaser (ゲームエンジン)
+  MIT License  https://github.com/phaserjs/phaser/blob/master/LICENSE.md
+- Workbox (オフライン用の仕組み)
+  MIT License  https://github.com/GoogleChrome/workbox/blob/v7/LICENSE
+
+これ以外の絵・音・文章・プログラムは © 2026 文房具ブラスター All rights reserved.
