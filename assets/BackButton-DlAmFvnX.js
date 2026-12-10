@@ -1,1 +1,0 @@
-import{U as r,t as m}from"./index-Bhs1Qk8F.js";import{R as s}from"./RoundedPanelButton-0s_4LjoL.js";const u={x:110,y:1128,w:180,h:64};function b(n,c,a={}){var e,o;const t=u;return new s(n,t.x,(e=a.y)!=null?e:t.y,t.w,t.h,{label:(o=a.label)!=null?o:m("common.back"),bg:r.surfaceRaised,onClick:c})}export{b as c};
